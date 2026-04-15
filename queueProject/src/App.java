@@ -85,7 +85,7 @@ public class App {
 
         String selectedTopicNumber = scan.next();
         scan.nextLine();
-        boolean found = addTopic(selected.getTopics(), topicNumber, selectedTopicNumber);          //
+        boolean found = addTopic(selected.getTopics(), topicNumber, selectedTopicNumber);          
 
         if (!found) {
             System.out.println("Subject dont exist");
